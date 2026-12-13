@@ -22,7 +22,7 @@
     color: #666;
     font-weight: 500;
 }
-        * {
+- {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -153,7 +153,6 @@
         }
 
         /* JOURNEY */
-        /* JOURNEY */
 
 #journey {
     padding: 70px 20px;
@@ -220,9 +219,98 @@
             font-weight: bold;
         }
 
+        /* PROJECTS & REPORTS (TAMBAHAN BARU) */
+        #projects {
+            padding: 70px 20px;
+            background: #f7f8ff;
+        }
+
+        #projects h2 {
+            text-align: center;
+            color: #5368d8;
+            margin-bottom: 15px;
+        }
+
+        .projects-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        .project-cards {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 25px;
+            flex-wrap: wrap;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .project-card {
+            width: 380px;
+            padding: 30px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .project-badge {
+            display: inline-block;
+            width: fit-content;
+            padding: 6px 14px;
+            background-color: #eef0ff;
+            color: #5b6ee1;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 14px;
+        }
+
+        .project-card h3 {
+            color: #5368d8;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            line-height: 1.7;
+            color: #555;
+            margin-bottom: 22px;
+        }
+
+        .project-btn {
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 25px;
+            background-color: #5b6ee1;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .project-btn:hover {
+            background-color: #414fa8;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(83, 104, 216, 0.3);
+        }
+
         /* CONTACT */
         .contact {
             text-align: center;
+            background-color: white;
         }
 
         .contact p {
@@ -358,6 +446,10 @@ html {
     .about-info {
         flex-wrap: wrap;
     }
+
+    .project-card {
+        width: 100%;
+    }
 }
     </style>
 
@@ -375,6 +467,7 @@ html {
             <a href="#journey">Journey</a>
             <a href="#committee">Committee</a>
             <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </ul>
     </nav>
@@ -566,6 +659,50 @@ html {
     <div class="skill">Event Management</div>
     <div class="skill">Content Writing</div>
 </div>
+
+    </section>
+
+
+    <!-- PROJECTS & REPORTS (TEMPAT FILE PDF & LINK WEB KARHUTLA) -->
+    <section id="projects">
+
+        <h2>Projects & Reports</h2>
+
+        <p class="projects-intro">
+            Kumpulan proyek web interaktif dan dokumen laporan yang pernah saya kerjakan.
+        </p>
+
+        <div class="project-cards">
+
+            <!-- KARTU 1: LAPORAN PDF TIK -->
+            <div class="project-card">
+                <div>
+                    <span class="project-badge">📄 Dokumen PDF</span>
+                    <h3>Laporan Tugas TIK</h3>
+                    <p>
+                        Dokumen laporan tugas mata kuliah Teknologi Informasi dan Komunikasi (TIK) yang dapat dibaca langsung maupun diunduh.
+                    </p>
+                </div>
+                <a href="2506813_Nabila Putri Dianasari_Laporan Project TIK.pdf" target="_blank" class="project-btn">
+                    📑 Buka Laporan PDF
+                </a>
+            </div>
+
+            <!-- KARTU 2: WEBSITE KARHUTLA -->
+            <div class="project-card">
+                <div>
+                    <span class="project-badge">🌐 Web Project</span>
+                    <h3>PyroFisika — Mitigasi Karhutla</h3>
+                    <p>
+                        Media edukasi dan simulasi interaktif seputar pencegahan serta mitigasi kebakaran hutan dan lahan (karhutla).
+                    </p>
+                </div>
+                <a href="https://ptridiana130-blip.github.io/PyroFisika/" target="_blank" class="project-btn">
+                    🔥 Kunjungi Website
+                </a>
+            </div>
+
+        </div>
 
     </section>
 
